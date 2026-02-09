@@ -32,17 +32,7 @@ const SignupSection = () => {
                     : "border-transparent text-muted-foreground hover:text-foreground"
                 }`}
               >
-                Crie seu Cadastro
-              </button>
-              <button
-                onClick={() => setActiveTab("login")}
-                className={`font-heading font-bold text-sm uppercase tracking-wider pb-2 border-b-2 transition-colors ${
-                  activeTab === "login"
-                    ? "border-primary text-primary"
-                    : "border-transparent text-muted-foreground hover:text-foreground"
-                }`}
-              >
-                Login
+                Entre em contato
               </button>
             </div>
 
@@ -60,15 +50,7 @@ const SignupSection = () => {
                   <Label className="text-muted-foreground text-xs uppercase tracking-wider">Contato:</Label>
                   <Input className="bg-secondary border-border mt-1" />
                 </div>
-                <div>
-                  <Label className="text-muted-foreground text-xs uppercase tracking-wider">CPF:</Label>
-                  <Input className="bg-secondary border-border mt-1" />
-                </div>
-                <div>
-                  <Label className="text-muted-foreground text-xs uppercase tracking-wider">Senha:</Label>
-                  <Input type="password" className="bg-secondary border-border mt-1" />
-                </div>
-                <Button variant="form" size="lg">Registrar</Button>
+                <Button variant="form" size="lg">Enviar</Button>
               </form>
             ) : (
               <form className="space-y-4" onSubmit={(e) => e.preventDefault()}>
